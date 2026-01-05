@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Přihláška do klubu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Přihláška do klubu</h1>
+
+    <form id="form" enctype="multipart/form-data">
+
+        <!-- Přezdívka -->
+        <label>
+            Přezdívka (povinné):
+            <input type="text" required>
+        </label>
+
+        <!-- Počet semestrů -->
+        <label>
+            Počet ukončených semestrů:
+            <input type="number" min="0" step="1">
+        </label>
+
+        <!-- Číslo dveří -->
+        <label>
+            Číslo oblíbených dveří (např. UN533):
+            <input type="text" pattern="[A-Za-z]{2}[0-9]{3}" placeholder="UN533">
+        </label>
+
+        <!-- Typ matice -->
+        <fieldset>
+            <legend>Oblíbený typ matice:</legend>
+            <label><input type="radio" name="matice" value="symetrická"> symetrická</label>
+            <label><input type="radio" name="matice" value="diagonální"> diagonální</label>
+            <label><input type="radio" name="matice" value="náhodná"> náhodná</label>
+        </fieldset>
+
+        <!-- Slider -->
+        <label>
+            Vztah ke kvadratickým formám:
+            <span>0 – netuším, 100 – učil bych to ostatní</span>
+            <input type="range" min="0" max="100" value="50" id="slider">
+            <strong>Hodnota: <span id="sliderValue">50</span></strong>
+        </label>
+
+        <!-- Multi select -->
+        <label>
+            Dokážu rozlišit (Ctrl + klik):
+            <select multiple>
+                <option>pozitivně definitní</option>
+                <option>semidefinitní</option>
+                <option>indefinitní</option>
+                <option>záleží na náladě</option>
+            </select>
+        </label>
+
+        <!-- Obrázek -->
+        <label>
+            Obrázek mého testu z Lineární algebry:
+            <input type="file" accept="image/*">
+        </label>
+
+        <!-- Email -->
+        <label>
+            Email (povinné):
+            <input type="email" id="email1" required>
+        </label>
+
+        <label>
+            Email pro kontrolu (povinné):
+            <input type="email" id="email2" required>
+        </label>
+
+        <p id="warning" class="warning hidden">
+            Emailové adresy se neshodují!
+        </p>
+
+        <!-- Tlačítka -->
+        <div class="buttons">
+            <button type="submit">Odeslat přihlášku</button>
+            <button type="reset">Reset</button>
+        </div>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

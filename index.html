@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Klub pokročilé akademické reflexe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1 id="nadpis">Klub pokročilé akademické reflexe</h1>
+
+    <p>
+        Klub se zaměřuje na pokročilé teoretické koncepty lineární algebry,
+        zejména studium kvadratických forem, jejich diagonalizace a vlastností
+        v ortogonálních vektorových prostorech.
+    </p>
+
+    <p>
+        Členství vyžaduje schopnost abstraktního myšlení, diskrétnost
+        a ochotu pracovat s pojmy, které se běžně neobjevují v běžné konverzaci.
+    </p>
+
+    <p id="tajnyText" class="hidden">
+        Ve skutečnosti se scházíme večer, pijeme kávu a předstíráme,
+        že rozumíme maticím.
+    </p>
+
+    <a class="button" href="prihlaska.html">Přejít na přihlášku</a>
+</div>
+
+<script>
+document.getElementById("nadpis").addEventListener("click", function () {
+    document.getElementById("tajnyText").classList.toggle("hidden");
+});
+</script>
+
+</body>
+</html>
